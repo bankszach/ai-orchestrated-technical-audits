@@ -1,0 +1,13 @@
+[
+  {
+    "id": "001",
+    "title": "EML Qualified Reproduction Audit",
+    "domain": "symbolic computation / complex elementary functions",
+    "type": "reproduction audit",
+    "status": "completed qualified audit; experimental reconciliation ongoing",
+    "evidence_level": "author acknowledged issue in private correspondence; public repo available",
+    "public_repo": "https://github.com/bankszach/eml-qualified-reproduction-audit",
+    "primary_skill": "AI-orchestrated technical audit",
+    "result_summary": "Broad reproduction succeeded; inverse-function branch-semantics issue identified and acknowledged."
+  }
+]
