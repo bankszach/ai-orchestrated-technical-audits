@@ -4,6 +4,10 @@ This portfolio documents cases where AI-assisted workflows were used to reproduc
 
 This portfolio is evidence of AI-orchestration skill: the ability to enter unfamiliar technical domains, build source-grounded workflows, direct local tests, preserve uncertainty, and produce artifacts that domain experts or maintainers can engage with.
 
+## Why This Portfolio Exists
+
+This portfolio is designed to show AI-operator skill through reproducible technical artifacts. The emphasis is not on claiming native expertise in every audited domain, but on demonstrating the ability to structure investigations, use AI systems responsibly, build local tests, document uncertainty, and communicate useful findings to experts or maintainers.
+
 ## What This Portfolio Is
 
 - AI-orchestrated research and testing portfolio.
@@ -11,12 +15,14 @@ This portfolio is evidence of AI-orchestration skill: the ability to enter unfam
 - Evidence of workflow design and operator skill.
 - Domain-agnostic contribution record.
 
-## What This Portfolio Is Not
+## What This Portfolio Does Not Claim
 
-- Not a claim of expert status in every domain.
+- Not claiming domain expertise in every field.
 - Not a collection of AI-generated essays.
-- Not proof that every finding is correct.
-- Not a claim that expert acknowledgment equals approval.
+- Not claiming every audit result is final truth.
+- Not claiming expert approval unless explicitly documented.
+- Not quoting private correspondence without permission.
+- Not using AI output as a substitute for reproducible artifacts.
 - Not a replacement for formal peer review.
 
 ## Case Studies
@@ -27,7 +33,7 @@ Domain: symbolic computation / complex elementary functions
 
 Result: broad reproduction succeeded; branch-semantics limitation identified.
 
-External validation: paper author acknowledged the branch issue in correspondence.
+External validation: paper author acknowledged the branch issue in private correspondence. This is validation of a specific technical finding, not approval of the entire repository.
 
 ## Portfolio Evidence Model
 

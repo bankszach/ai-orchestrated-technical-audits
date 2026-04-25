@@ -26,7 +26,7 @@
 
 ## External Validation
 
-The author acknowledged the branch issue in private correspondence. Private correspondence is not quoted publicly without permission.
+The author acknowledged the inverse-function branch-semantics issue in private correspondence. This is external validation of the technical finding, not approval of the entire repository. Private correspondence is not quoted publicly without permission.
 
 ## Evidence Level
 

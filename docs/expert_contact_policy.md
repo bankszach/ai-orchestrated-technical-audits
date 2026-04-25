@@ -21,3 +21,7 @@ Expert and maintainer contact should be respectful, specific, and bounded.
 - Record that a response occurred only in terms permitted for public use.
 - Do not quote private correspondence without explicit permission.
 - Distinguish acknowledgment of a technical issue from broader approval of the project.
+- Private emails are not quoted without permission.
+- Private acknowledgments may be described conservatively when the description does not reveal private wording.
+- If public documentation of a response is needed, ask permission first.
+- Preserve all original context privately so the public summary does not distort the exchange.

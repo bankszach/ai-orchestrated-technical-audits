@@ -11,6 +11,14 @@ This portfolio uses evidence levels to keep claims proportional to the support a
 - Level 4 - Issue confirmed, PR accepted, or correction acknowledged
 - Level 5 - Formal citation, merge, release note, or public acknowledgment
 
+## Level 3 vs. Level 4
+
+Level 3 means an author, maintainer, or domain expert responded substantively.
+
+Level 4 means the issue, correction, pull request, or contribution was explicitly accepted, confirmed, merged, or otherwise acted upon.
+
+When the supporting exchange is private, public wording should remain conservative unless permission is granted to document the exchange directly.
+
 ## EML Case Classification
 
 The EML Qualified Reproduction Audit is classified cautiously as:
