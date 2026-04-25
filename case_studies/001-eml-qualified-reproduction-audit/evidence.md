@@ -26,8 +26,16 @@
 
 ## External Validation
 
-The author acknowledged the inverse-function branch-semantics issue in private correspondence. This is external validation of the technical finding, not approval of the entire repository. Private correspondence is not quoted publicly without permission.
+The paper author responded in private correspondence and acknowledged the specific branch-semantics issue. The correspondence is not quoted publicly. This is evidence of a substantive expert response to a specific technical finding, not approval of the full repository or portfolio.
+
+## Public / Private Evidence
+
+Public evidence: GitHub audit repository, tests, reports, status matrix, and documented methodology.
+
+Private-held evidence: author correspondence acknowledging the specific branch issue; not quoted without permission.
 
 ## Evidence Level
 
-Level 3 / Level 4 candidate, depending on how private correspondence is documented.
+Public evidence: Level 2 - public repo with tests and reports.
+
+Private-held evidence: Level 3 / Level 4 candidate - the author responded substantively and acknowledged the specific branch issue in private correspondence. The correspondence is not quoted publicly.

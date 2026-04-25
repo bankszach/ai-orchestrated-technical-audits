@@ -1,5 +1,7 @@
 # Workflow
 
+Public audit repository: https://github.com/bankszach/eml-qualified-reproduction-audit
+
 ## Seven-Stage Process
 
 1. Paper review.
@@ -13,3 +15,5 @@
 ## Notes
 
 The workflow deliberately separates local numerical reproduction from stronger claims about source-backed symbolic proof closure.
+
+The workflow also separates public evidence from private-held evidence under the portfolio [responsible representation policy](../../../docs/representation_policy.md).

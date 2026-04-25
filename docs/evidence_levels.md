@@ -2,6 +2,8 @@
 
 This portfolio uses evidence levels to keep claims proportional to the support available.
 
+See [representation_policy.md](representation_policy.md) for rules on representing public evidence, private correspondence, and external expert or maintainer interactions.
+
 ## Levels
 
 - Level 0 - Internal experiment only
@@ -19,11 +21,19 @@ Level 4 means the issue, correction, pull request, or contribution was explicitl
 
 When the supporting exchange is private, public wording should remain conservative unless permission is granted to document the exchange directly.
 
+## Public vs. Private-Held Evidence
+
+Public evidence is evidence that readers can directly inspect through public links, such as repositories, tests, reports, GitHub issues, pull requests, public comments, releases, citations, or public acknowledgments.
+
+Private-held evidence is evidence that exists but is not publicly quoted or shown because it comes from private correspondence. It may be described conservatively as evidence of a specific interaction, but the private material itself is not used as a public quote without permission.
+
 ## EML Case Classification
 
 The EML Qualified Reproduction Audit is classified cautiously as:
 
-Level 3 / Level 4 candidate, depending on how private correspondence is documented.
+Public evidence: Level 2 - public repo with tests and reports.
+
+Private-held evidence: Level 3 / Level 4 candidate - the author responded substantively and acknowledged the specific branch issue in private correspondence. The correspondence is not quoted publicly.
 
 Private correspondence should not be quoted publicly without permission. Until permission is granted, describe the interaction as author acknowledged the issue in private correspondence or keep it private.
 

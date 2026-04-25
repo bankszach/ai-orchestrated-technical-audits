@@ -8,7 +8,7 @@ This repository presents technical audit work as evidence of AI operator skill. 
 - Separate local reproduction results from source-backed facts and inference.
 - Preserve uncertainty when a result is promising but not verified.
 - Treat author and maintainer communication as technical engagement, not automatic approval.
-- Do not quote private correspondence without permission.
+- Private correspondence is not quoted without permission.
 - Prefer artifacts that can be inspected, rerun, or tested.
 - Make non-claims explicit.
 

@@ -2,6 +2,8 @@
 
 Expert and maintainer contact should be respectful, specific, and bounded.
 
+Representation of any external response must follow [representation_policy.md](representation_policy.md).
+
 ## Before Contact
 
 - Confirm the local artifact runs.

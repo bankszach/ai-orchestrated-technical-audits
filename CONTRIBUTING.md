@@ -2,10 +2,12 @@
 
 Contributions should preserve the portfolio's evidence distinctions and restrained framing.
 
+External interactions must follow the [responsible representation policy](docs/representation_policy.md).
+
 ## Ground Rules
 
 - Do not make expert approval claims without public proof or explicit permission.
-- Do not quote private correspondence without permission.
+- Private correspondence is not quoted without permission.
 - Preserve the distinction between source-backed facts, local test results, and inference.
 - Every case study must include a clear non-claims section.
 - Artifacts should be reproducible where possible.

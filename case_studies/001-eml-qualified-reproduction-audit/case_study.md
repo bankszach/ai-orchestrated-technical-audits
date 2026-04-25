@@ -1,8 +1,10 @@
-# Case Study: EML Qualified Reproduction Audit
+# 001 - EML Qualified Reproduction Audit
 
 ## Summary
 
-This case documents an AI-orchestrated reproduction/proof-audit of a symbolic-computation paper involving EML, a proposed single binary operator plus the constant 1 for generating a scientific-calculator basis.
+An AI-orchestrated reproduction/proof-audit of a current symbolic-computation paper claiming that a single binary operator, EML, plus the constant 1 can generate a scientific-calculator basis.
+
+Public audit repository: https://github.com/bankszach/eml-qualified-reproduction-audit
 
 ## Domain
 
@@ -34,11 +36,17 @@ The audit broadly reproduced the primitive-generation chain and preserved the in
 
 ## Result
 
-Broad reproduction succeeded. The audit identified an inverse-function branch-semantics issue in the discovery/verification chain.
+Broad reproduction succeeded. The audit registered all 36 Table 1 primitives, found no missing source witnesses, retired all untested rows, and identified a branch-semantics limitation in the inverse-function discovery/verification chain.
 
 ## External Engagement
 
-The paper author acknowledged the branch issue in private correspondence. This is external validation of the technical finding, not approval of the entire repository. Private correspondence is not quoted publicly without permission.
+The paper author responded in private correspondence and acknowledged the specific branch-semantics issue. The correspondence is not quoted publicly. This is evidence of a substantive expert response to a specific technical finding, not approval of the full repository or portfolio.
+
+## Public / Private Evidence
+
+Public evidence: GitHub audit repository, tests, reports, status matrix, and documented methodology.
+
+Private-held evidence: author correspondence acknowledging the specific branch issue; not quoted without permission.
 
 ## Final Framing
 
@@ -46,4 +54,8 @@ This is a qualified reproduction and expert-acknowledged technical audit. It is 
 
 ## Transferable Skill Demonstrated
 
-The case demonstrates AI-operator skill: scoping an unfamiliar technical claim, using AI systems to accelerate source review and test design, running local checks, documenting uncertainty, and communicating a narrow finding for expert review.
+This case demonstrates AI-orchestrated technical audit skill: source acquisition, literature triage, local testing, witness registry design, branch diagnostics, uncertainty management, report writing, and expert-facing communication in an unfamiliar domain.
+
+## Representation Policy
+
+This case follows the portfolio [responsible representation policy](../../../docs/representation_policy.md).

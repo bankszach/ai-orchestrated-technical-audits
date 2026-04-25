@@ -29,15 +29,21 @@ This portfolio is designed to show AI-operator skill through reproducible techni
 
 ### 001 - EML Qualified Reproduction Audit
 
+The first portfolio case is an AI-orchestrated qualified reproduction audit of the EML single-operator elementary-functions paper. The public artifact is a GitHub repository with tests, reports, and a status matrix. The audit identified a branch-semantics issue in the inverse-function discovery/verification chain. The paper author responded in private correspondence and acknowledged the specific issue; that correspondence is not quoted publicly and is not represented as approval of the full repository.
+
 Domain: symbolic computation / complex elementary functions
 
-Result: broad reproduction succeeded; branch-semantics limitation identified.
+Public artifact: [eml-qualified-reproduction-audit](https://github.com/bankszach/eml-qualified-reproduction-audit)
 
-External validation: paper author acknowledged the branch issue in private correspondence. This is validation of a specific technical finding, not approval of the entire repository.
+Case study: [case_studies/001-eml-qualified-reproduction-audit/](case_studies/001-eml-qualified-reproduction-audit/)
+
+Executive summary: [case_studies/001-eml-qualified-reproduction-audit/executive_summary.md](case_studies/001-eml-qualified-reproduction-audit/executive_summary.md)
 
 ## Portfolio Evidence Model
 
 The evidence model is documented in [docs/evidence_levels.md](docs/evidence_levels.md).
+
+External interactions are governed by [docs/representation_policy.md](docs/representation_policy.md).
 
 ## Methodology
 

@@ -23,6 +23,7 @@ REQUIRED_ROOT_FILES = [
     "docs/audit_methodology.md",
     "docs/candidate_selection_criteria.md",
     "docs/expert_contact_policy.md",
+    "docs/representation_policy.md",
     "docs/ai_operator_skill_map.md",
     "docs/future_targets.md",
     "backlog/candidate_papers.md",
@@ -42,15 +43,47 @@ REQUIRED_CASE_FILES = [
     "links.md",
 ]
 
-DISALLOWED_CLAIMS = [
-    re.compile(r"\bendorsed\b", re.IGNORECASE),
-    re.compile(r"\bexpert-certified\b", re.IGNORECASE),
+EML_CASE_DIR = ROOT / "case_studies/001-eml-qualified-reproduction-audit"
+EML_PUBLIC_REPO = "https://github.com/bankszach/eml-qualified-reproduction-audit"
+EML_REQUIRED_FILES = [
+    "executive_summary.md",
+    "artifact_checklist.md",
+]
+EML_REPO_LINK_FILES = [
+    "README.md",
+    "case_study.md",
+    "evidence.md",
+    "workflow.md",
+    "artifacts.md",
+    "external_acknowledgment.md",
+    "non_claims.md",
+    "links.md",
+    "executive_summary.md",
+    "artifact_checklist.md",
 ]
 
+UNSAFE_PHRASES = [
+    "author " + "endorsed",
+    "expert " + "endorsed",
+    "signed " + "off",
+    "certif" + "ied",
+    "proved the paper " + "wrong",
+    "refuted the " + "paper",
+    "expert-" + "approved",
+]
+
+PRIVATE_TERMS = [
+    "private " + "correspondence",
+    "private " + "email",
+    "author " + "email",
+]
 PRIVATE_QUOTE_PATTERN = re.compile(
-    r"(private correspondence|private email|author email)\s*:\s*[\"'“”]",
+    r"(" + "|".join(re.escape(term) for term in PRIVATE_TERMS) + r")\s*:\s*[\"'“”]",
     re.IGNORECASE,
 )
+PRIVATE_CORRESPONDENCE = "private " + "correspondence"
+NOT_QUOTED = "not " + "quoted"
+NOT_QUOTED_PUBLICLY = "not " + "quoted publicly"
 
 
 def iter_text_files() -> list[Path]:
@@ -100,18 +133,34 @@ def main() -> int:
             if not (case_dir / filename).exists():
                 errors.append(f"case {case_id} missing {filename}")
 
+    for filename in EML_REQUIRED_FILES:
+        if not (EML_CASE_DIR / filename).exists():
+            errors.append(f"EML case missing {filename}")
+
+    for filename in EML_REPO_LINK_FILES:
+        path = EML_CASE_DIR / filename
+        if path.exists() and EML_PUBLIC_REPO not in path.read_text(encoding="utf-8", errors="replace"):
+            errors.append(f"EML case file missing public audit repo link: {path.relative_to(ROOT)}")
+
     placeholder = ROOT / "case_studies/002-placeholder/README.md"
     if not placeholder.exists():
         errors.append("missing placeholder case README")
 
     for path in iter_text_files():
         text = path.read_text(encoding="utf-8", errors="replace")
+        lower_text = text.lower()
         rel = path.relative_to(ROOT)
-        for pattern in DISALLOWED_CLAIMS:
-            if pattern.search(text):
-                errors.append(f"disallowed claim language in {rel}: {pattern.pattern}")
+        for phrase in UNSAFE_PHRASES:
+            if phrase in lower_text:
+                errors.append(f"unsafe claim language in {rel}: {phrase}")
         if PRIVATE_QUOTE_PATTERN.search(text):
-            warnings.append(f"possible private correspondence quote in {rel}")
+            warnings.append(f"possible private-correspondence quote in {rel}")
+        if (
+            PRIVATE_CORRESPONDENCE in lower_text
+            and NOT_QUOTED not in lower_text
+            and NOT_QUOTED_PUBLICLY not in lower_text
+        ):
+            warnings.append(f"private-correspondence mention lacks not-quoted caveat in {rel}")
 
     print("Portfolio validation")
     print("====================")

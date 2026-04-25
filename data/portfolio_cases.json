@@ -5,9 +5,9 @@
     "domain": "symbolic computation / complex elementary functions",
     "type": "reproduction audit",
     "status": "completed qualified audit; experimental reconciliation ongoing",
-    "evidence_level": "Level 3 / Level 4 candidate; author acknowledged issue in private correspondence; public repo available",
+    "evidence_level": "Public Level 2; private-held Level 3 / Level 4 candidate; private correspondence is not quoted publicly",
     "public_repo": "https://github.com/bankszach/eml-qualified-reproduction-audit",
     "primary_skill": "AI-orchestrated technical audit",
-    "result_summary": "Broad reproduction succeeded; inverse-function branch-semantics issue identified and acknowledged in private correspondence."
+    "result_summary": "Broad reproduction succeeded; all 36 Table 1 primitives registered; no missing source witnesses; untested rows retired; inverse-function branch-semantics limitation identified and acknowledged in private correspondence, not quoted publicly."
   }
 ]
