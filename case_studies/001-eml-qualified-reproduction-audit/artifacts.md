@@ -15,4 +15,4 @@
 
 ## Representation
 
-Private correspondence is not quoted publicly. External response status is summarized only as a specific technical interaction under the portfolio [responsible representation policy](../../../docs/representation_policy.md).
+Private correspondence is not quoted publicly. External response status is summarized only as a specific technical interaction under the portfolio [responsible representation policy](../../docs/representation_policy.md).

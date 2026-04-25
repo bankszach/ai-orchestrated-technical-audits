@@ -58,4 +58,4 @@ This case demonstrates AI-orchestrated technical audit skill: source acquisition
 
 ## Representation Policy
 
-This case follows the portfolio [responsible representation policy](../../../docs/representation_policy.md).
+This case follows the portfolio [responsible representation policy](../../docs/representation_policy.md).

@@ -8,4 +8,4 @@ Do not quote private correspondence without permission.
 
 This acknowledgment is recorded as technical engagement with a specific branch issue. It is not presented as broader approval of this portfolio or every audit conclusion.
 
-Representation policy: [../../../docs/representation_policy.md](../../../docs/representation_policy.md)
+Representation policy: [../../docs/representation_policy.md](../../docs/representation_policy.md)

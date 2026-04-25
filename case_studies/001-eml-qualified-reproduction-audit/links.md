@@ -5,7 +5,7 @@
 - EML qualified reproduction audit: https://github.com/bankszach/eml-qualified-reproduction-audit
 - Executive summary: [executive_summary.md](executive_summary.md)
 - Artifact checklist: [artifact_checklist.md](artifact_checklist.md)
-- Representation policy: [../../../docs/representation_policy.md](../../../docs/representation_policy.md)
+- Representation policy: [../../docs/representation_policy.md](../../docs/representation_policy.md)
 
 ## Private Material
 

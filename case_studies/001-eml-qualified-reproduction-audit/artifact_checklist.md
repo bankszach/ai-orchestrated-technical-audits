@@ -9,4 +9,4 @@
 - [x] Experimental reconciliation status included
 - [x] External response status included; private correspondence is not quoted publicly
 - [x] Non-claims present
-- [x] Representation policy followed: [../../../docs/representation_policy.md](../../../docs/representation_policy.md)
+- [x] Representation policy followed: [../../docs/representation_policy.md](../../docs/representation_policy.md)

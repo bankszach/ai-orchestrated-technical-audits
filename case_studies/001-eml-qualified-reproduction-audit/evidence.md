@@ -6,7 +6,7 @@
 
 ## Experimental Follow-up
 
-- Local placeholder: eml-branch-witness-reconciliation
+Experimental reconciliation work is ongoing separately. It is not linked here as a public artifact.
 
 ## Audit Counts
 

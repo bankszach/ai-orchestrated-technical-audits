@@ -6,7 +6,7 @@ Public audit repository: https://github.com/bankszach/eml-qualified-reproduction
 
 Executive summary: [executive_summary.md](executive_summary.md)
 
-Representation policy: [../../../docs/representation_policy.md](../../../docs/representation_policy.md)
+Representation policy: [../../docs/representation_policy.md](../../docs/representation_policy.md)
 
 ## What Was Done
 

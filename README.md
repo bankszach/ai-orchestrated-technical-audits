@@ -4,6 +4,15 @@ This portfolio documents cases where AI-assisted workflows were used to reproduc
 
 This portfolio is evidence of AI-orchestration skill: the ability to enter unfamiliar technical domains, build source-grounded workflows, direct local tests, preserve uncertainty, and produce artifacts that domain experts or maintainers can engage with.
 
+Public repository: [bankszach/ai-orchestrated-technical-audits](https://github.com/bankszach/ai-orchestrated-technical-audits)
+
+## Start Here
+
+- Portfolio index: [PORTFOLIO_INDEX.md](PORTFOLIO_INDEX.md)
+- First case executive summary: [case_studies/001-eml-qualified-reproduction-audit/executive_summary.md](case_studies/001-eml-qualified-reproduction-audit/executive_summary.md)
+- Responsible representation policy: [docs/representation_policy.md](docs/representation_policy.md)
+- Evidence levels: [docs/evidence_levels.md](docs/evidence_levels.md)
+
 ## Why This Portfolio Exists
 
 This portfolio is designed to show AI-operator skill through reproducible technical artifacts. The emphasis is not on claiming native expertise in every audited domain, but on demonstrating the ability to structure investigations, use AI systems responsibly, build local tests, document uncertainty, and communicate useful findings to experts or maintainers.
@@ -44,6 +53,14 @@ Executive summary: [case_studies/001-eml-qualified-reproduction-audit/executive_
 The evidence model is documented in [docs/evidence_levels.md](docs/evidence_levels.md).
 
 External interactions are governed by [docs/representation_policy.md](docs/representation_policy.md).
+
+## Repository Map
+
+- [PORTFOLIO_INDEX.md](PORTFOLIO_INDEX.md) - case list and evidence summary.
+- [case_studies/001-eml-qualified-reproduction-audit/](case_studies/001-eml-qualified-reproduction-audit/) - completed EML portfolio case.
+- [docs/](docs/) - methodology, evidence levels, representation policy, and operator skill map.
+- [backlog/](backlog/) - placeholders for future candidate tracking.
+- [scripts/](scripts/) - local portfolio validation checks.
 
 ## Methodology
 
